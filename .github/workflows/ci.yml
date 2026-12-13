@@ -9,7 +9,7 @@ jobs:
           destination: ['platform=iOS Simulator,OS=15.0,name=iPhone 13 Pro Max']
     steps:
       - name: Checkout
-        uses: actions/checkout@master
+        uses: actions/checkout@61b9e3751b92087fd0b06925ba6dd6314e06f089 # master
       - name: Build and test
         run: |
           set -o pipefail && xcodebuild -scheme ForemWebView -sdk iphonesimulator -destination "${destination}" test | xcpretty
